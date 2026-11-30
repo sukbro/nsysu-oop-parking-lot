@@ -26,3 +26,21 @@ The backend core consists of 15 classes designed around key Object-Oriented Prog
 ├── src/          # Java backend domain classes and Swing GUI source files
 ├── docs/         # UML Class Diagram and project documentation
 └── README.md     # Project overview and build instructions
+
+## 3. Running the Swing GUI
+
+Requires JDK 17+.
+
+* Windows: double-click `run.bat`
+* macOS / Linux: `sh run.sh`
+
+Or compile manually (the `-encoding UTF-8` flag is required, otherwise the Chinese UI text is garbled):
+
+```text
+javac -encoding UTF-8 -d out src/*.java
+java -cp out ParkingApp
+```
+
+Use **Demo → Add Demo Vehicles** to load the same three vehicles as the console demo. The **English / 中文** button in the header switches the UI language.
+
+Frontend design: MVC (`ParkingLotModel` is the model, the `*Panel` classes are views) with Observer for refresh and language switching (`I18n`); all UI strings live in `Text.java`; `PaymentForm` mirrors the backend `PaymentProcessor` polymorphism.
