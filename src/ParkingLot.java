@@ -136,7 +136,7 @@ public class ParkingLot implements Serializable
         for (ParkingTicket ticket : activeTickets.values()) 
         {
             Vehicle v = ticket.getVehicle();
-            if (v != null && v.getLicensePlate().equalsIgnoreCase(target)) 
+            if (v != null && v.getLicensePlate().equals(target)) 
             {
                 return true;
             }
