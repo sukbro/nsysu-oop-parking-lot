@@ -15,7 +15,7 @@ public abstract class Vehicle implements Serializable
         {
             throw new IllegalArgumentException("License plate must not be null or blank.");
         }
-        this.licensePlate = licensePlate.trim().toUpperCase();
+        this.licensePlate = licensePlate.trim();
     }
 
     public String getLicensePlate() 
