@@ -84,7 +84,7 @@ public class ParkingLotModel
         }
         for (ParkingTicket ticket : lot.getActiveTickets())
         {
-            if (ticket.getTicketId().equalsIgnoreCase(ticketId.trim()))
+            if (ticket.getTicketId().equals(ticketId.trim()))
             {
                 return ticket;
             }
