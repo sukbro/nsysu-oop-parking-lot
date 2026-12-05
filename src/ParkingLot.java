@@ -132,7 +132,7 @@ public class ParkingLot implements Serializable
         {
             return false;
         }
-        String target = licensePlate.trim().toUpperCase();
+        String target = licensePlate.trim();
         for (ParkingTicket ticket : activeTickets.values()) 
         {
             Vehicle v = ticket.getVehicle();
