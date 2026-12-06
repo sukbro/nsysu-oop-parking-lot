@@ -7,7 +7,7 @@ An object-oriented Parking Lot Management System developed in Java for the Objec
 The backend core consists of 15 classes designed around key Object-Oriented Programming principles and design patterns:
 
 * **Abstraction & Inheritance**:
-  * `Vehicle` (abstract base class) encapsulates common attributes (normalized license plate, entry timestamp, `equals`/`hashCode` contract) and defines abstract methods for hourly rates and spot requirements.
+  * `Vehicle` (abstract base class) encapsulates common attributes (license plate, entry timestamp, `equals`/`hashCode` contract) and defines abstract methods for hourly rates and spot requirements.
   * `Car` ($40/hr, requires `REGULAR` spot) and `Motorcycle` ($20/hr, prefers `COMPACT` spot with fallback compatibility for `REGULAR` spots) extend `Vehicle` to implement polymorphic behavior.
 * **Strategy Pattern**:
   * `PaymentProcessor` defines a unified payment contract implemented by `CashPayment` (cash tendered and change calculation) and `CreditCardPayment` (card number validation and last-4-digit masking).
@@ -23,9 +23,14 @@ The backend core consists of 15 classes designed around key Object-Oriented Prog
 ## 2. Project Structure
 
 ```text
-├── src/          # Java backend domain classes and Swing GUI source files
-├── docs/         # UML Class Diagram and project documentation
-└── README.md     # Project overview and build instructions
+├── src/                    # Java backend domain classes and Swing GUI source files
+├── docs/
+│   ├── UML_backend.pdf     # Backend UML Class Diagram
+│   └── UML_Frontend.pdf    # Frontend UML Class Diagram
+├── run.bat                 # Windows launcher script
+├── run.sh                  # macOS / Linux launcher script
+└── README.md               # Project overview and build instructions
+```
 
 ## 3. Running the Swing GUI
 
