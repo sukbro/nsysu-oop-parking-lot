@@ -33,3 +33,32 @@ The backend core consists of 15 classes designed around key Object-Oriented Prog
 ├── run.bat                                                     # Windows launcher script
 ├── run.sh                                                      # macOS / Linux launcher script
 └── README.md                                                   # Project overview and build instructions
+```
+
+## 3. How to Run
+
+Requires **JDK 17+**.
+
+* **Windows:** double-click `run.bat`
+* **macOS / Linux:** run `sh run.sh`
+
+Or compile manually (the `-encoding UTF-8` flag is required, otherwise the Chinese UI text is garbled):
+
+```bash
+javac -encoding UTF-8 -d out src/*.java
+java -cp out ParkingApp
+```
+
+Quick start: use **Demo → Add Demo Vehicles** to load sample vehicles, then try vehicle entry, exit, and payment. The **English / 中文** button in the header switches the UI language.
+
+## 4. Documents
+
+> ⚠️ **The Final Project Report PDF must be downloaded and opened locally** (Adobe Acrobat, Edge, Chrome, Preview, etc.). It contains **clickable links / jump-to-section navigation**, which does **not** work in GitHub's online preview.
+
+| Document | Link |
+|---|---|
+| **Final Project Report (PDF)** — clickable navigation, download required | [⬇️ Download](https://github.com/sukbro/nsysu-oop-parking-lot/raw/main/docs/Group1%20Parking%20Lot%20OOP%20Report.pdf) |
+| Project Report Extract (PDF) | [View](docs/Group1%20Parking%20Lot%20OOP%20Report%20%28extract%29.pdf) |
+| Backend UML Class Diagram (PDF) | [View](docs/UML_backend.pdf) |
+| Frontend UML Class Diagram (PDF) | [View](docs/UML_Frontend.pdf) |
+| Final Presentation Slides (PPTX) | [⬇️ Download](https://github.com/sukbro/nsysu-oop-parking-lot/raw/main/docs/Parking%20Lot%20Management%20System%20-%20OOP%20Final%20Presentation.pptx) |
