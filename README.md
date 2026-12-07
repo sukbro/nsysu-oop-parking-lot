@@ -25,7 +25,7 @@ The backend core consists of 15 classes designed around key Object-Oriented Prog
 ```text
 ├── src/                                                        # Java backend domain classes and Swing GUI source files
 ├── docs/
-│   ├── Group1 Parking Lot OOP Report.pdf                       # Final Project Report
+│   ├── Group1 Parking Lot OOP Report (full).pdf                       # Final Project Report
 │   ├── Group1 Parking Lot OOP Report (extract).pdf             # Project Report Extract
 │   ├── Parking Lot Management System - OOP Final Presentation.pptx # Final Presentation Slides
 │   ├── UML_backend.pdf                                         # Backend UML Class Diagram
@@ -57,7 +57,7 @@ Quick start: use **Demo → Add Demo Vehicles** to load sample vehicles, then tr
 
 | Document | Link |
 |---|---|
-| **Final Project Report (PDF)** — clickable navigation, download required | [⬇️ Download](https://github.com/sukbro/nsysu-oop-parking-lot/raw/main/docs/Group1%20Parking%20Lot%20OOP%20Report.pdf) |
+| **Final Project Report Full (PDF)** — clickable navigation, download required | [⬇️ Download](https://github.com/sukbro/nsysu-oop-parking-lot/raw/main/docs/Group1%20Parking%20Lot%20OOP%20Report.pdf) |
 | Project Report Extract (PDF) | [View](docs/Group1%20Parking%20Lot%20OOP%20Report%20%28extract%29.pdf) |
 | Backend UML Class Diagram (PDF) | [View](docs/UML_backend.pdf) |
 | Frontend UML Class Diagram (PDF) | [View](docs/UML_Frontend.pdf) |
