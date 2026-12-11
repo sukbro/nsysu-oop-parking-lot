@@ -46,7 +46,7 @@ The project is split into two strictly separated layers: a **backend engine** (1
 ├── src/                                                        # Java backend domain classes and Swing GUI source files (30 files)
 ├── docs/
 │   ├── Group1 Parking Lot OOP Report(full).pdf                 # Final Project Report (full version)
-│   ├── Group1 Parking Lot OOP Report (extract).pdf             # Project Report Extract (9-page short version)
+│   ├── Group1 Parking Lot OOP Report (extract).pdf             # Project Report Extract (13-page short version)
 │   ├── Parking Lot Management System — OOP Final Presentation.pptx # Final Presentation Slides
 │   ├── UML_backend.pdf                                         # Backend UML Class Diagram
 │   └── UML_Frontend.pdf                                        # Frontend UML Class Diagram
@@ -83,7 +83,7 @@ Quick start:
 | Document | Link |
 |---|---|
 | **Final Project Report Full (PDF)** — clickable navigation, download required | [⬇️ Download](https://github.com/sukbro/nsysu-oop-parking-lot/raw/main/docs/Group1%20Parking%20Lot%20OOP%20Report%28full%29.pdf) |
-| Project Report Extract (PDF, 9 pages) | [View](docs/Group1%20Parking%20Lot%20OOP%20Report%20%28extract%29.pdf) |
+| Project Report Extract (PDF, 13 pages) | [View](docs/Group1%20Parking%20Lot%20OOP%20Report%20%28extract%29.pdf) |
 | Backend UML Class Diagram (PDF) | [View](docs/UML_backend.pdf) |
 | Frontend UML Class Diagram (PDF) | [View](docs/UML_Frontend.pdf) |
 | Final Presentation Slides (PPTX) | [⬇️ Download](https://github.com/sukbro/nsysu-oop-parking-lot/raw/main/docs/Parking%20Lot%20Management%20System%20%E2%80%94%20OOP%20Final%20Presentation.pptx) |
@@ -92,9 +92,9 @@ Quick start:
 
 | Name | Contributions |
 |---|---|
-| 吳承翰 | Back-end UML Diagramming, Back-end Development, Back-end Report Writing, Oral Presentation, Slide Preparation |
-| 保賢哲 | Front-end UML Diagramming, Front-end Report Writing, Oral Presentation, Slide Preparation |
-| 許庭耀 | Front-end Development, Minor Back-end Modifications, Oral Presentation, Slide Preparation |
-| 陳兆豪 | Oral Presentation, Slide Preparation |
-| 李淳仕 | Oral Presentation, Slide Preparation |
-| 劉允謙 | Oral Presentation, Slide Preparation |
+| 吳承翰 | Back-end UML Diagramming, Back-end Development, Core Report Writing & Integration (Back-end), Oral Presentation, Slide Preparation |
+| 保賢哲 | Front-end UML Diagramming, Core Report Writing & Integration (Front-end), Oral Presentation, Slide Preparation |
+| 許庭耀 | Front-end Development, Minor Back-end Modifications, Minor Report Revisions, Oral Presentation, Slide Preparation |
+| 陳兆豪 | Minor Report Revisions, Oral Presentation, Slide Preparation |
+| 李淳仕 | Minor Report Revisions, Oral Presentation, Slide Preparation |
+| 劉允謙 | Minor Report Revisions, Oral Presentation, Slide Preparation |
